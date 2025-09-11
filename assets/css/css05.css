@@ -5,46 +5,62 @@
     font-family: Montserrat;
 }
 
-.img-div{
-    width: 1440px;
-    height: 1024px;
+body {
+    background-color: #05285b;
 }
-.text-div{
+
+.container {
+    width: 1440px;
+}
+
+.img-div {
+    float: right;
+    padding-top: 200px;
+}
+
+.content {
     padding-top: 248px;
     padding-left: 165px;
 }
-.text-div h2{
+
+.content h2 {
     font-weight: 700;
     font-size: 60px;
     line-height: 70px;
     letter-spacing: -0.7px;
-    width: 500px;
     color: #ffffff;
+    margin-bottom: 12px;
 }
-.text-div p{
+
+.content p {
     font-weight: 400;
     font-size: 20px;
     line-height: 32px;
     letter-spacing: 0px;
     color: #ffffff;
-    width: 500px;
-    margin-top: 12px;
+    margin-bottom: 32px;
 }
-.text-div button{
+
+.content a {
+    font-weight: 600;
     border-radius: 3px;
     background-color: #dc3545;
     padding: 16px 72px;
-    border: none;
-    margin-top: 32px;
-}
-.text-div button a{
-    font-weight: 600;
     font-size: 23px;
     line-height: 32px;
     text-align: center;
     color: #ffffff;
     text-decoration: none;
+    display: inline-block;
+    margin-bottom: 24px;
 }
-.text-div .mini-img{
-    margin-top: 24px;
+
+.mini-img img{
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+.mini-img span {
+    font-size: 14px;
+    color: #ffffff;
 }
